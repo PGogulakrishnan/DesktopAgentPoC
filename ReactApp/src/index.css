@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg-gradient: linear-gradient(135deg, #0f0c1b 0%, #15102a 50%, #0c0914 100%);
+  --card-bg: rgba(26, 21, 48, 0.4);
+  --card-border: rgba(123, 97, 255, 0.15);
+  --card-border-hover: rgba(123, 97, 255, 0.4);
+  --text-primary: #f1f0f7;
+  --text-secondary: #9993b8;
+  --accent-purple: #7b61ff;
+  --accent-purple-glow: rgba(123, 97, 255, 0.4);
+  --accent-cyan: #00f0ff;
+  --accent-cyan-glow: rgba(0, 240, 255, 0.3);
+  --success-green: #00ff88;
+  --error-red: #ff3b3b;
+  --sans-serif: 'Inter', system-ui, sans-serif;
+  --heading-font: 'Outfit', system-ui, sans-serif;
+  --code-font: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--sans-serif);
+  color: var(--text-primary);
+  background: #09070f;
+  background-image: var(--bg-gradient);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}

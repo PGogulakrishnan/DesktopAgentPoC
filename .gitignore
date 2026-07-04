@@ -1,0 +1,30 @@
+# === .NET Core / Visual Studio ===
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# === Node / React ===
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+.stylelintcache
+
+# === IDEs / Editors ===
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# === Operating System ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+[Dd]ownloads/
